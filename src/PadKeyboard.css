@@ -1,0 +1,211 @@
+/* key spacing, text preview, and focus states for controller typing */
+
+.pad-keyboard-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(5, 8, 6, 0.72);
+  backdrop-filter: blur(10px);
+  padding: 24px;
+  overflow: auto;
+}
+.pad-keyboard {
+  width: min(960px, 100%);
+  background: #181d18;
+  border: 1px solid #3b4738;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 30px 100px #000b;
+  color: #f3f4e9;
+}
+.pad-keyboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+.pad-keyboard-header p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #b7cb9a;
+  margin: 0 0 7px;
+}
+.pad-keyboard-header h2 {
+  font-size: 22px;
+  font-weight: 650;
+  margin: 0;
+  max-width: 760px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pad-preview {
+  min-height: 60px;
+  max-height: 140px;
+  overflow: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #0b100c;
+  border: 1px solid #3c4938;
+  border-radius: 10px;
+  padding: 16px;
+  font:
+    20px/1.4 ui-monospace,
+    Consolas,
+    monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  position: relative;
+}
+.pad-preview mark {
+  background: #c0ec7640;
+  color: inherit;
+}
+.pad-placeholder {
+  color: #67715f;
+  font-size: 15px;
+  padding-top: 3px;
+}
+.pad-caret {
+  color: #d5ff83;
+  font-weight: 800;
+}
+.pad-secret-icon {
+  color: #9ba68e;
+  flex: none;
+  margin-top: 5px;
+}
+.pad-keyboard-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #9ba58e;
+  font-size: 11px;
+  margin: 10px 0 16px;
+}
+.pad-limit {
+  font-size: 12px;
+  color: #efc37c;
+  margin: 0 0 12px;
+}
+.pad-keys {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.pad-key-row {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+.pad-key {
+  border: 1px solid #394233;
+  border-radius: 8px;
+  background: #242c22;
+  color: #f0f2e6;
+  min-height: 44px;
+  min-width: 44px;
+  flex: 0 1 8.8%;
+  padding: 8px;
+  font: 600 17px/1.2 inherit;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition:
+    background 0.12s,
+    border-color 0.12s,
+    transform 0.12s;
+}
+.pad-key:hover {
+  background: #34432b;
+  border-color: #6e8a54;
+}
+.pad-key:focus-visible {
+  outline: 3px solid #d2f998;
+  outline-offset: 2px;
+  background: #3a4b2e;
+  transform: translateY(-2px);
+}
+.pad-key-icon {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+}
+.pad-wide {
+  flex: 1 1 auto;
+  font-size: 13px;
+}
+.pad-action-row {
+  margin-top: 3px;
+}
+.pad-space {
+  flex: 2 1 auto;
+  font-size: 14px;
+}
+.pad-active {
+  background: #43552f;
+  border-color: #9bbb72;
+  color: #d9ffa2;
+}
+.pad-done {
+  flex: 1.2 1 auto;
+  background: #c7ef80;
+  border-color: #c7ef80;
+  color: #18200e;
+  font-size: 14px;
+}
+.pad-done:hover,
+.pad-done:focus-visible {
+  background: #dcff9e;
+  color: #101608;
+}
+
+/* keep all keyboard rows within reach on shorter screens */
+@media (max-height: 760px) {
+  .pad-keyboard-backdrop {
+    padding: 12px;
+  }
+  .pad-keyboard {
+    padding: 16px;
+  }
+  .pad-keyboard-header {
+    margin-bottom: 10px;
+  }
+  .pad-keyboard-header h2 {
+    font-size: 18px;
+  }
+  .pad-preview {
+    min-height: 45px;
+    padding: 9px 12px;
+    font-size: 17px;
+  }
+  .pad-keyboard-meta {
+    margin: 7px 0 10px;
+  }
+  .pad-key {
+    min-height: 36px;
+  }
+  .pad-keys,
+  .pad-key-row {
+    gap: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pad-key {
+    transition: none;
+  }
+}
+.reduce-motion .pad-key {
+  transition: none;
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "zelda",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "file": "zelda.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "mario",
+    "title": "Super Mario 64",
+    "file": "mario.png",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e9/Super_Mario_64.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_64",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "metroid",
+    "title": "Metroid Prime",
+    "file": "metroid.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Metroid_Prime",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "chrono",
+    "title": "Chrono Trigger",
+    "file": "chrono.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a7/Chrono_Trigger.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "colossus",
+    "title": "Shadow of the Colossus",
+    "file": "colossus.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_of_the_Colossus_%282005%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "halo",
+    "title": "Halo: Combat Evolved",
+    "file": "halo.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "kart",
+    "title": "Mario Kart: Double Dash",
+    "file": "kart.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/78/Mario_Kart_Double_Dash.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart%3A_Double_Dash",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  },
+  {
+    "id": "recomp",
+    "title": "The Legend of Zelda: Majora's Mask",
+    "file": "recomp.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/60/The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg/330px-The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora's_Mask",
+    "notice": "Game cover artwork belongs to its respective copyright holder; included in the clearly labeled private showcase only."
+  }
+]

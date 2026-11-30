@@ -1,0 +1,13 @@
+Side Quest
+Copyright © 2026 Cellulite. All rights reserved.
+
+You may build and run Side Quest for personal use. Contact Cellulite for permission
+to redistribute the original application or use it commercially.
+
+This notice applies to Cellulite's original work. Third-party software, artwork,
+trademarks and audio belong to their respective owners and carry their own terms.
+Use games, firmware, music and other media that you have permission to use.
+
+The Windows package includes Electron's LICENSE and LICENSES.chromium.html,
+renderer dependency notices under resources/app/notices, and console photograph
+credits under resources/app/dist/art/hardware/Credits.txt.

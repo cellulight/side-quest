@@ -1,0 +1,226 @@
+/* console carousel layout, perspective, and emulator status */
+
+.orbit-home {
+  --station: #d3d3d3;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: hidden;
+  color: #f3f3f3;
+  background: radial-gradient(
+    ellipse at 50% 40%,
+    color-mix(in srgb, var(--station) 19%, #141414) 0%,
+    #161616 36%,
+    #0d0d0d 72%
+  );
+  isolation: isolate;
+}
+.orbit-home::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background-image:
+    radial-gradient(1px 1px at 33% 21%, #ffffff88, transparent),
+    radial-gradient(1px 1px at 71% 68%, #ffffff66, transparent),
+    radial-gradient(2px 2px at 91% 14%, #aaaaaa88, transparent);
+  background-size:
+    167px 183px,
+    247px 113px,
+    379px 267px;
+}
+.orbit-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(18px, 3vh, 42px) 5vw;
+  gap: 20px;
+}
+.orbit-home > .page-footer {
+  margin: auto 5vw 0;
+  padding: 12px 0;
+}
+.orbit-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: clamp(18px, 2vw, 32px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  font-style: italic;
+}
+.orbit-wordmark .brand-symbol {
+  width: clamp(44px, 3.8vw, 64px);
+  height: auto;
+}
+.orbit-header nav,
+.orbit-header button,
+.orbit-enter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.orbit-header nav {
+  gap: 12px;
+}
+.orbit-header button,
+.orbit-title > button,
+.emulator-status button {
+  border: 1px solid #ffffff22;
+  background: #151515bd;
+  color: #ededed;
+  padding: 9px 16px;
+  border-radius: 32px;
+  cursor: pointer;
+}
+
+/* position console images against the sloping orbit rings */
+.orbit-stage {
+  position: relative;
+  width: min(100%, 1700px);
+  height: clamp(270px, 44vh, 630px);
+  align-self: center;
+  perspective: 1000px;
+}
+.orbital-plane {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 16%;
+  height: 57%;
+  border: 2px solid color-mix(in srgb, var(--station) 43%, transparent);
+  border-radius: 50%;
+  box-shadow:
+    0 4px 20px color-mix(in srgb, var(--station) 15%, transparent),
+    inset 0 -4px 16px color-mix(in srgb, var(--station) 10%, transparent);
+  transform: rotate(-2deg);
+}
+.orbital-plane.inner {
+  inset: 23% 17% auto;
+  height: 40%;
+  opacity: 0.35;
+  border-style: dashed;
+  transform: rotate(-2deg);
+}
+.orbit-object {
+  width: min(39vw, 580px);
+  height: auto;
+  aspect-ratio: 1.6;
+  position: absolute;
+  will-change: transform, left, top;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.orbit-object img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 11px #00000099);
+}
+.orbit-object.front img {
+  animation: orbital-float 4s ease-in-out infinite;
+  filter: drop-shadow(0 15px 20px #00000088)
+    drop-shadow(0 0 9px color-mix(in srgb, var(--hardware) 30%, transparent));
+}
+.orbit-object span {
+  position: absolute;
+  bottom: 0;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px black;
+  font-size: 17px;
+}
+.orbit-object.front span {
+  visibility: hidden;
+}
+@keyframes orbital-float {
+  50% {
+    transform: translateY(-8px) rotate(1.2deg);
+  }
+}
+.reduce-motion .orbit-object.front img {
+  animation: none;
+}
+
+/* keep the active system name and actions underneath the carousel */
+.orbit-detail {
+  text-align: center;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 11px;
+  padding: 6px 20px 28px;
+}
+.orbit-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 3vw, 65px);
+}
+.orbit-title small {
+  font-size: 12px;
+  color: var(--station);
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+.orbit-title h1 {
+  margin: 6px 0 0;
+  font-size: clamp(38px, 5.2vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+.orbit-title > button {
+  border-radius: 50%;
+  padding: 9px;
+}
+.orbit-game-count {
+  color: #c3c3c3;
+}
+.orbit-enter {
+  background: var(--station);
+  color: #161616;
+  font-weight: 750;
+  border: 0;
+  border-radius: 28px;
+  padding: 13px 31px;
+  cursor: pointer;
+}
+.orbit-shell {
+  display: block;
+  background: #0d0d0d;
+}
+.orbit-home :focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.emulator-status {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 14px;
+  color: #c7c7c7;
+  text-align: center;
+}
+.emulator-status code {
+  color: #b1b1b1;
+  word-break: break-all;
+  font-size: 12px;
+}
+.emulator-status button {
+  padding: 6px 13px;
+  margin: 2px 4px;
+  font-size: 13px;
+}
+.form-stack .emulator-status {
+  align-items: start;
+  text-align: left;
+}

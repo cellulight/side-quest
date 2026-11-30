@@ -1,0 +1,50 @@
+/* style the music controls and the two volume sliders */
+
+.audio-deck {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  margin: 0.9rem 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.audio-now {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+.audio-now strong {
+  font-size: 1.13rem;
+  overflow-wrap: anywhere;
+}
+.audio-now span,
+.audio-now small {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.audio-level {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1rem 0;
+}
+.audio-level span {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.audio-level output {
+  font-variant-numeric: tabular-nums;
+}
+.audio-settings .audio-level input[type='range'] {
+  width: 100%;
+  min-height: 28px;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--lime, #df2440);
+}
+.audio-settings .button-row {
+  flex-wrap: wrap;
+}
