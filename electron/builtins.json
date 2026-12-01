@@ -140,6 +140,22 @@
     "copyableExtensions": ["nds"]
   },
   {
+    "id": "switch",
+    "name": "Nintendo Switch",
+    "short": "Switch",
+    "company": "NINTENDO",
+    "year": "2017",
+    "color": "#f08a8a",
+    "tagline": "Home and handheld collection",
+    "folder": "Switch",
+    "emulatorName": "Ryujinx",
+    "filenames": ["ryujinx.exe", "ryujinx.ava.exe"],
+    "args": ["--fullscreen", "{rom}"],
+    "platformIds": [130],
+    "extensions": ["nsp", "xci", "nca", "nro", "nso"],
+    "copyableExtensions": ["nsp", "xci"]
+  },
+  {
     "id": "pc",
     "name": "PC Recomps",
     "short": "PC Recomps",

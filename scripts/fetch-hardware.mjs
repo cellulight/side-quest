@@ -15,6 +15,7 @@ const files = {
   pc: 'IBM PC XT (transparent).png',
   wiiu: 'Wii U Console and Gamepad.png',
   nds: 'Nintendo-DS-Fat-Blue.png',
+  switch: 'Nintendo-Switch-wJoyCons-BlRd-Standing-FL.png',
   nes: 'NES-Console-Set.png',
   genesis: 'Sega-Genesis-Mk2-6button.png',
   dreamcast: 'Dreamcast-Console-Set.png',

@@ -24,11 +24,12 @@ function library(t) {
   };
 }
 
-test('Wii U and DS detect their emulator, filter ROMs and build launch arguments', async (t) => {
+test('Wii U, DS and Switch detect their emulator, filter ROMs and build launch arguments', async (t) => {
   const { store, picker } = library(t);
   for (const [system, exe, rom, args] of [
     ['wiiu', 'Cemu.exe', 'sample.wua', ['-f', '-g']],
     ['nds', 'melonDS.exe', 'sample.nds', ['-f']],
+    ['switch', 'Ryujinx.exe', 'sample.nsp', ['--fullscreen']],
   ]) {
     const gameFolder = systemFolder(store, system, 'Games');
     const gamePath = path.join(gameFolder, rom);

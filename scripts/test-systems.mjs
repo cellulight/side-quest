@@ -104,6 +104,7 @@ try {
   for (const [systemName, systemFolder, executable, emulator, rom] of [
     ['Nintendo Wii U', 'WiiU', 'Cemu.exe', 'Cemu', 'Test.wua'],
     ['Nintendo DS', 'NDS', 'melonDS.exe', 'melonDS', 'Test.nds'],
+    ['Nintendo Switch', 'Switch', 'Ryujinx.exe', 'Ryujinx', 'Test.nsp'],
   ]) {
     const romPath = path.join(root, 'Games', systemFolder, rom);
     await fs.writeFile(
@@ -132,10 +133,10 @@ try {
   );
   assert.deepEqual(
     saved.games.map((game) => game.system).sort(),
-    [system.id, 'nds', 'wiiu'].sort(),
+    [system.id, 'nds', 'switch', 'wiiu'].sort(),
   );
   console.log(
-    'PASS: custom system, PNG, alternate emulator, Wii U and DS imports, and restart persistence',
+    'PASS: custom system, PNG, alternate emulator, Wii U, DS and Switch imports, and restart persistence',
   );
 } catch (cause) {
   await page.screenshot({ path: path.join(folder, 'failure.png') }).catch(() => {});

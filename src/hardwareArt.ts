@@ -11,6 +11,7 @@ const aliases: Record<string, string[]> = {
   gbc: ['gbc', 'game boy color', 'nintendo game boy color'],
   gba: ['gba', 'game boy advance', 'nintendo game boy advance'],
   nds: ['ds', 'nds', 'nintendo ds'],
+  switch: ['switch', 'nintendo switch'],
   genesis: ['genesis', 'sega genesis', 'mega drive', 'sega mega drive'],
   dreamcast: ['dc', 'dreamcast', 'sega dreamcast'],
   ps1: ['ps1', 'psx', 'playstation', 'sony playstation', 'playstation 1'],

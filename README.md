@@ -21,7 +21,7 @@ The first launch includes clearly labeled **Showcase** entries to demonstrate th
 ## Add and play a game
 
 1. Rotate the console ring with Left/Right, the D-pad, mouse wheel, or arrow buttons. Select **Open Library** to browse that system. The app checks for its emulator when you select it.
-2. Extract the complete emulator distribution into the folder shown on screen, then press **Refresh**. Side Quest recognizes mGBA in `Emulators/GBA`, Snes9x in `Emulators/SNES`, Project64 in `Emulators/N64`, Dolphin in `Emulators/GameCube`, PCSX2 in `Emulators/PS2`, and xemu in `Emulators/Xbox`. Nested release folders are supported. You can also select another executable through **Settings → Emulators**. Configure controller, graphics, and any required BIOS inside the emulator. Launch arguments are one argument per line; `{rom}` is replaced with the game's path. Presets are starting points and may need adjustment for your emulator version.
+2. Extract the complete emulator distribution into the folder shown on screen, then press **Refresh**. Side Quest recognizes mGBA in `Emulators/GBA`, Snes9x in `Emulators/SNES`, Project64 in `Emulators/N64`, Dolphin in `Emulators/GameCube`, PCSX2 in `Emulators/PS2`, xemu in `Emulators/Xbox`, and Ryujinx in `Emulators/Switch`. Nested release folders are supported. You can also select another executable through **Settings → Emulators**. Configure controller, graphics, and any required BIOS inside the emulator. Launch arguments are one argument per line; `{rom}` is replaced with the game's path. Presets are starting points and may need adjustment for your emulator version.
 3. Choose **Add Game**, then select a ROM/disc image or a PC recomp executable. Give it a title, choose the system and emulator where applicable, and import it.
 4. Open the game page and press **Play**. The launcher returns when the directly launched process exits and records its session time.
 
@@ -29,7 +29,7 @@ Imports reference existing files by default. For supported single-file ROMs, cho
 
 ## Add a system or emulator
 
-For Wii U, put Cemu in `Emulators/WiiU`. For Nintendo DS, put melonDS in `Emulators/NDS`. Side Quest creates both folders. Open either console in the carousel to see whether its emulator is ready.
+For Wii U, put Cemu in `Emulators/WiiU`. For Nintendo DS, put melonDS in `Emulators/NDS`. For Nintendo Switch, put Ryujinx in `Emulators/Switch`, then add your own keys and firmware inside Ryujinx. Side Quest creates these folders. Open a console in the carousel to see whether its emulator is ready.
 
 Under **Settings → Emulators**, use **Add Emulator** for another executable for an existing console. Use **Add System** for a console of your own. Choose its emulator, enter the game file extensions, and optionally choose a PNG. Side Quest creates the system folders and adds the console to the carousel, sidebar, and game importer. It uses a bundled photograph for recognized console names and a joystick image for other systems. You can select an emulator profile when importing a game.
 
@@ -71,7 +71,7 @@ The packaged app defaults to a `SideQuestLibrary` folder beside the executable. 
 ```text
 SideQuestLibrary/
   Library/library.sqlite
-  Games/{SNES,N64,GameCube,WiiU,PS2,Xbox,GBA,NDS,PC-Recomps}/
+  Games/{SNES,N64,GameCube,WiiU,PS2,Xbox,GBA,NDS,Switch,PC-Recomps}/
   Emulators/
   BIOS/
   Media/
