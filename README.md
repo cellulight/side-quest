@@ -4,6 +4,12 @@ A private Windows arcade for your ROMs, emulators, and PC recompilations. React 
 
 Browse your collection from the couch with the animated console carousel. Each game card shows play history. Game details bring artwork, clips, household reviews and guide links together.
 
+![The console carousel on the home screen](docs/screenshots/home.png)
+
+| Library | Game details | Settings |
+| --- | --- | --- |
+| ![The game library with showcase entries](docs/screenshots/library.png) | ![A showcase game's detail page](docs/screenshots/game.png) | ![The general settings tab](docs/screenshots/settings.png) |
+
 ## Open the app
 
 Extract the Windows release ZIP to a writable folder and open **Side Quest.exe**. If you downloaded the source, build it using the instructions below. Supply your own games, emulator executables, firmware and background music.

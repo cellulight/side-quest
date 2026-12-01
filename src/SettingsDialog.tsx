@@ -132,7 +132,7 @@ export function SettingsDialog({
           <div className="settings-block">
             <div className="section-label">
               <HardDrive size={19} />
-              <h3>Game Directory.</h3>
+              <h3>Game Directory</h3>
             </div>
             <p className="muted">
               Artwork, your database, and backups live here. Game files can stay in their
@@ -186,7 +186,7 @@ export function SettingsDialog({
           <div className="settings-block">
             <div className="section-label">
               <Monitor size={19} />
-              <h3>Graphics.</h3>
+              <h3>Graphics</h3>
             </div>
             <div className="screen-options">
               <button
@@ -250,7 +250,7 @@ export function SettingsDialog({
             </div>
           </div>
           <div className="settings-block">
-            <h3>Take a Look Around.</h3>
+            <h3>Take a Look Around</h3>
             <p className="muted">
               Showcase games demonstrate the library design. They contain no ROMs and cannot
               be launched.
